@@ -34,7 +34,7 @@ OpenUI 的赌注：与其在 JSON 上打补丁，不如设计一门为"模型生
 
 ## 核心机制拆解
 
-**1. OpenUI Lang：流式优先的紧凑语言。** 模型边吐 token，前端边解析渲染——语言结构本身支持增量输出，不用等完整 JSON。官方基准（tiktoken GPT-5 编码器，七个 UI 场景对比两种 JSON 流式格式）显示 token 消耗比 json-render/C1 JSON 平均**省 67%**。
+<strong>1. OpenUI Lang：流式优先的紧凑语言。</strong> 模型边吐 token，前端边解析渲染——语言结构本身支持增量输出，不用等完整 JSON。官方基准（tiktoken GPT-5 编码器，七个 UI 场景对比两种 JSON 流式格式）显示 token 消耗比 json-render/C1 JSON 平均<strong>省 67%</strong>。
 
 **2. 框架无关的架构分层。** 核心是与框架解耦的规范与运行时，React/Vue/Svelte/Angular 均有官方绑定；组件库与聊天界面目前 React 先行，深度体验在 React 生态最佳。
 

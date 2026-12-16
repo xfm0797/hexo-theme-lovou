@@ -15,7 +15,7 @@ tags:
 
 > X-Notepad v0.16.1：笔记 + 代码，一个窗口。Tauri 2 + CodeMirror 6 + WebAssembly 插件——从 10 月 27 日第一个提交到 0.16.1，两周，十六个 minor 版本
 
-仓库：**[github.com/xfm0797/x-notepad](https://github.com/xfm0797/x-notepad)**（0.16.1）
+仓库：[**github.com/xfm0797/x-notepad**](https://github.com/xfm0797/x-notepad)（0.16.1）
 
 ---
 
@@ -85,4 +85,4 @@ Markdown 解析用 comrak（GFM：表格 / 任务列表 / 删除线 / 脚注）�
 - **插件市场内容化**：市场机制已就位（索引 + 验签 + 面板），缺的是内容和审核流程；
 - **发布链路**：签名密钥分发与多平台打包成型后走正式 release。
 
-仓库：**[github.com/xfm0797/x-notepad](https://github.com/xfm0797/x-notepad)** —— 两周十六版，插件从第一行代码起就没离开过沙箱。
+仓库：[**github.com/xfm0797/x-notepad**](https://github.com/xfm0797/x-notepad) —— 两周十六版，插件从第一行代码起就没离开过沙箱。

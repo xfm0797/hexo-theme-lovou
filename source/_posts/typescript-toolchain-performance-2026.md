@@ -51,10 +51,10 @@ npx tsc --extendedDiagnostics --incremental false | grep -E "Check time|Files:|L
 
 不改变项目结构就能做的一批设置：
 
-- **`skipLibCheck: true`**——跳过 node_modules 里的声明检查，大项目提速明显。注意它也会掩盖应用层引用库类型的错误，折中方案是"库检查"和"应用检查"分成两个 CI 任务；
-- **`incremental: true` + 指定 `tsBuildInfoFile`**——缓存编译信息，改动只重检增量；
-- **`noUnusedLocals` / `noUnusedParameters`**——顺带治理死代码，喂饱 tree-shaking；
-- **`import type`**——纯类型导入编译后完全擦除，不留模块引用痕迹。对发布 npm 包的库尤其重要；
+- <strong>`skipLibCheck: true`</strong>——跳过 node_modules 里的声明检查，大项目提速明显。注意它也会掩盖应用层引用库类型的错误，折中方案是"库检查"和"应用检查"分成两个 CI 任务；
+- <strong>`incremental: true` + 指定 `tsBuildInfoFile`</strong>——缓存编译信息，改动只重检增量；
+- <strong>`noUnusedLocals` / `noUnusedParameters`</strong>——顺带治理死代码，喂饱 tree-shaking；
+- <strong>`import type`</strong>——纯类型导入编译后完全擦除，不留模块引用痕迹。对发布 npm 包的库尤其重要；
 - **`include` / `exclude` 写精确**——别让编译器扫测试快照和生成目录。
 
 **点评。** 这份清单的关键词是"便宜"：每一条都不动架构，半小时能全开。真正的分水岭在下一节。

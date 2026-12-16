@@ -15,7 +15,7 @@ tags:
 
 > HexoManager v1.2.1：Tauri 2 + React + Rust 的 Hexo 多站点桌面管理工具——从 9 月 10 日的第一个提交到现在，走过一个季度、三个 minor 版本线
 
-仓库：**[github.com/xfm0797/HexoManager](https://github.com/xfm0797/HexoManager)**（MIT，v1.2.1，macOS / Linux / Windows 三端产物 + latest.json 自动更新）
+仓库：[**github.com/xfm0797/HexoManager**](https://github.com/xfm0797/HexoManager)（MIT，v1.2.1，macOS / Linux / Windows 三端产物 + latest.json 自动更新）
 
 ---
 
@@ -81,4 +81,4 @@ cd ../another-site && npx hexo clean && npx hexo s
 - **构建产物分析**：0 字节页面检测要做成主动告警而不是事后人肉 `find`（这个坑我吃过太多次）；
 - **多站点 Git 状态聚合**：现在每个站点的 Git 是独立页面，想在一个视图里看完全部待推送。
 
-仓库：**[github.com/xfm0797/HexoManager](https://github.com/xfm0797/HexoManager)** —— 一个季度，97 个提交，50 个测试在守着。
+仓库：[**github.com/xfm0797/HexoManager**](https://github.com/xfm0797/HexoManager) —— 一个季度，97 个提交，50 个测试在守着。

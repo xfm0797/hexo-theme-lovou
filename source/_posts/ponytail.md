@@ -36,7 +36,7 @@ Ponytail 的人设一句话说完："Makes your AI agent think like the laziest 
 
 **1. 用数据说话的"懒"。** Ponytail 5 在一套公开基准（Claude Code + Opus 5.5，39 个任务含一个真实 FastAPI + React 仓库，各跑 5 次）中的成绩：
 
-- 代码量 **-53%**、耗时 -41%、成本 -26%、token -45%；
+- 代码量 <strong>-53%</strong>、耗时 -41%、成本 -26%、token -45%；
 - 同时，98% 的风险逻辑带有测试（不用该技能只有 68%）；
 - Agent 自己写的测试能抓住 66% 的注入 Bug（不用只有 46%）；
 - 六个安全任务（SQL 注入、路径穿越、伪造 token、限流、畸形 CSV、缓存）全部通过。

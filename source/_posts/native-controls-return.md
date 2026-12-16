@@ -43,7 +43,7 @@ tags:
 
 它自带的东西：渲染在**顶层（top layer）**，不受任何祖先裁剪影响；自动处理 Esc 关闭、点击外部关闭；打开时把其余内容标记为 inert（不可聚焦）。
 
-**`<dialog>`**：`showModal()` 打开的是模态对话框，自带遮罩（`::backdrop`）、焦点陷阱（焦点被限制在对话框内）、Esc 关闭、`aria-modal` 语义。
+<strong>`<dialog>`</strong>：`showModal()` 打开的是模态对话框，自带遮罩（`::backdrop`）、焦点陷阱（焦点被限制在对话框内）、Esc 关闭、`aria-modal` 语义。
 
 ```js
 dialog.showModal();   // 模态

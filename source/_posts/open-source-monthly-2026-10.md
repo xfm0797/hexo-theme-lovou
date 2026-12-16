@@ -62,4 +62,4 @@ tags:
 
 ## 结语
 
-把 7 个榜单横向铺开看，这个月开源圈最值得关注的不是某个单点爆款，而是结构性的变化：**Agent 从"演示品"变成了"生产资料"**，围绕它的每一层——算力（vLLM）、记忆（hindsight）、上下文（headroom/context-mode）、运行时（OpenShell）、协作（orca/paperclip）、安全（security-audit-skill）、生态（插件目录）——都出现了成熟的开源方案。下一期盘点，我们继续追踪这些项目的演进。
+把 7 个榜单横向铺开看，这个月开源圈最值得关注的不是某个单点爆款，而是结构性的变化：<strong>Agent 从"演示品"变成了"生产资料"</strong>，围绕它的每一层——算力（vLLM）、记忆（hindsight）、上下文（headroom/context-mode）、运行时（OpenShell）、协作（orca/paperclip）、安全（security-audit-skill）、生态（插件目录）——都出现了成熟的开源方案。下一期盘点，我们继续追踪这些项目的演进。

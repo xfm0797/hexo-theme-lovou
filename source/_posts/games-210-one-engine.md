@@ -15,7 +15,7 @@ tags:
 
 > 免下载、免登录、免构建，打开浏览器就能玩；所有音效都是算出来的，没有一个音频文件
 
-站点：**[game.lovou.pw](https://game.lovou.pw)**
+站点：[**game.lovou.pw**](https://game.lovou.pw)
 
 ---
 

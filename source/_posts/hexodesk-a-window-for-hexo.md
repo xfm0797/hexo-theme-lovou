@@ -16,7 +16,7 @@ tags:
 
 > 一个用 Go + Wails v2 写的 Hexo 桌面管理器：安装后全程图形界面，新建站点 → 新建文章 → 预览 → 生成 → 部署，一个终端都不用开
 
-仓库：**[github.com/xfm0797/hexodesk](https://github.com/xfm0797/hexodesk)**（MIT，v1.0.0，2026-11-28 发布）
+仓库：[**github.com/xfm0797/hexodesk**](https://github.com/xfm0797/hexodesk)（MIT，v1.0.0，2026-11-28 发布）
 
 ---
 
@@ -26,7 +26,7 @@ Hexo 的命令行体验对开发者是享受——`hexo new`、`hexo g`、`hexo 
 
 我已经做过 **HexoManager**（Tauri 2 + React + Rust），为什么又来一个 HexoDesk？答案在技术路线的选择上：
 
-- **HexoManager** 是重前端路线：React + TypeScript 上)**，占 24,283 行，功能页面 16 个，适合把复杂管理做成工作台；
+- <strong>HexoManager</strong> 是重前端路线：React + TypeScript 上)**，占 24,283 行，功能页面 16 个，适合把复杂管理做成工作台；
 - **HexoDesk** 想验证的是另一条路：**Go 后端 + Web 前端 + 零 npm 构建链**。核心逻辑全在 Go 里，`internal/core` 不依赖 GUI 可独立测试，前端刻意写成零依赖静态页（`frontend/dist`，无 npm 无 Vite）。
 
 两个项目回答同一个问题的两面：**Hexo 的桌面工具，最少需要多少前端框架？** HexoDesk 的答案是：不需要。
@@ -95,4 +95,4 @@ Hexo 的命令行体验对开发者是享受——`hexo new`、`hexo g`、`hexo 
 2. 增加 latest.json 自动更新，与 HexoManager 的更新链路对齐；
 3. 把 HexoManager 里好用的 front-matter 模板功能移植过来。
 
-仓库：**[github.com/xfm0797/hexodesk](https://github.com/xfm0797/hexodesk)** —— 4 个提交、18 个测试，把 Hexo 收进一个窗口的第一次尝试。
+仓库：[**github.com/xfm0797/hexodesk**](https://github.com/xfm0797/hexodesk) —— 4 个提交、18 个测试，把 Hexo 收进一个窗口的第一次尝试。

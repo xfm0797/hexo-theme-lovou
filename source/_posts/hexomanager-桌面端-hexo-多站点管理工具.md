@@ -403,7 +403,7 @@ hexo-manager/
 
 ### 异步命令注意事项
 
-Tauri 异步命令的 future 必须满足 `Send`，因此**不能跨 `.await` 持有 `State<'_, AppState>` 借用或 `MutexGuard`**。项目统一采用以下模式：
+Tauri 异步命令的 future 必须满足 `Send`，因此<strong>不能跨 `.await` 持有 `State<'_, AppState>` 借用或 `MutexGuard`</strong>。项目统一采用以下模式：
 
 ```rust
 #[tauri::command]
@@ -518,7 +518,7 @@ git push origin v1.0.0
 ### TypeScript
 
 - 启用**严格模式**（`strict: true`）
-- **禁止使用 `any`**，确需逃逸时使用 `unknown` 并显式收窄
+- <strong>禁止使用 `any`</strong>，确需逃逸时使用 `unknown` 并显式收窄
 - 启用 `noUnusedLocals` 与 `noUnusedParameters`，不允许遗留未使用的导入或变量
 - 类型导入统一使用 `import type { X } from '...'`
 

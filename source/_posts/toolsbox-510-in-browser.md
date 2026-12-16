@@ -15,7 +15,7 @@ tags:
 
 > 一个纯前端、零依赖、无需构建的工具箱：打开就是全部，输入的东西一个字节都不上传
 
-站点：**[tools.lovou.pw](https://tools.lovou.pw)**｜仓库：MIT 协议开源
+站点：[**tools.lovou.pw**](https://tools.lovou.pw)｜仓库：MIT 协议开源
 
 ---
 

@@ -15,7 +15,7 @@ tags:
 
 > xfmpress v0.4.24：零依赖的 Node.js 静态站点生成器，多线程渲染， Nunjucks 风格模板，主题即插即用，插件 npm 安装——从 0.1.0 到现在，正好一个月
 
-npm：**[xfmpress](https://www.npmjs.com/package/xfmpress)**（命令 `xfm`，MIT，今天刚发 0.4.24）｜文档：**[doc.lovou.pw/docs/xfmpress](https://doc.lovou.pw/docs/xfmpress/)**
+npm：[**xfmpress**](https://www.npmjs.com/package/xfmpress)（命令 `xfm`，MIT，今天刚发 0.4.24）｜文档：[**doc.lovou.pw/docs/xfmpress**](https://doc.lovou.pw/docs/xfmpress/)
 
 ---
 
@@ -107,4 +107,4 @@ npm：**[xfmpress](https://www.npmjs.com/package/xfmpress)**（命令 `xfm`，MI
 
 原则和写 xfmpanel 时一样：每加一个能力，先问「这个需求值不值得引擎多一行代码」。一个月 0.1.0 → 0.4.24，200 个测试在身后站着，敢往前走。
 
-仓库：**[github.com/xfm0797/xfmpress](https://github.com/xfm0797/xfmpress)**｜安装：`npm i -g xfmpress`，`xfm create my-blog` 30 秒起站。
+仓库：[**github.com/xfm0797/xfmpress**](https://github.com/xfm0797/xfmpress)｜安装：`npm i -g xfmpress`，`xfm create my-blog` 30 秒起站。

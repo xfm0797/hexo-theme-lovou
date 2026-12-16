@@ -16,7 +16,7 @@ tags:
 
 > xfmpanel v1.0.0：零依赖的轻量主机面板 —— 环境一键装、站点全生命周期、证书自动续期，而面板进程从头到尾碰不到 root
 
-仓库：**[github.com/xfm0797/xfmpanel](https://github.com/xfm0797/xfmpanel)**（MIT，v1.0.0 已发布）｜技术栈：Node.js 22，**零第三方依赖**
+仓库：[**github.com/xfm0797/xfmpanel**](https://github.com/xfm0797/xfmpanel)（MIT，v1.0.0 已发布）｜技术栈：Node.js 22，**零第三方依赖**
 
 ---
 
@@ -124,4 +124,4 @@ tags:
 
 下一步想做的两件事：**计划任务**（cron 管理 + 备份策略）和**防火墙端口管理**（仍走 op 白名单，不开放任意 iptables）。原则不变：每加一个能力，先问「它值得换 agent 注册表里多一行吗」。
 
-仓库在这里，欢迎 star / issue / PR：**[github.com/xfm0797/xfmpanel](https://github.com/xfm0797/xfmpanel)**
+仓库在这里，欢迎 star / issue / PR：[**github.com/xfm0797/xfmpanel**](https://github.com/xfm0797/xfmpanel)

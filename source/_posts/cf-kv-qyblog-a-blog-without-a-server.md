@@ -16,7 +16,7 @@ tags:
 
 > 青屿博客：完全跑在 Cloudflare Workers 免费计划上的动态博客——数据存 KV，前台能搜索能分享，后台在线写文章，一台服务器都不用开
 
-仓库：**[github.com/xfm0797/cf-kv-qyblog](https://github.com/xfm0797/cf-kv-qyblog)**（MIT，v1.0.0，今天初始化开源）
+仓库：[**github.com/xfm0797/cf-kv-qyblog**](https://github.com/xfm0797/cf-kv-qyblog)（MIT，v1.0.0，今天初始化开源）
 
 ---
 
@@ -53,7 +53,7 @@ Cloudflare Workers 免费计划 + KV 正好补这个空：一个 Worker 进程�
 
 **前台**：首页、文章列表与详情、分类页、独立页面、友链、归档、全文搜索、RSS、Sitemap、robots.txt、健康检查。
 
-**后台 `/admin`**：密码登录、文章 / 分类 / 页面 / 友链增删改、站点设置、图床管理、一键初始化示例内容。签名 Cookie + CSRF 校验 + 登录失败限流（同 IP 10 分钟内 5 次失败），HttpOnly + SameSite 一应俱全。
+<strong>后台 `/admin`</strong>：密码登录、文章 / 分类 / 页面 / 友链增删改、站点设置、图床管理、一键初始化示例内容。签名 Cookie + CSRF 校验 + 登录失败限流（同 IP 10 分钟内 5 次失败），HttpOnly + SameSite 一应俱全。
 
 **写作体验**：Markdown 工具栏（H2/H3、粗体、斜体、删除线、引用、列表、代码块、链接、图片、表格），`Ctrl+B` / `Ctrl+I` 快捷键；配好图床后支持拖拽图片、粘贴截图、工具栏上传——上传由 Worker 代理，Token 不暴露给浏览器，图片自动插到光标处。
 
@@ -90,7 +90,7 @@ Cloudflare Workers 免费计划 + KV 正好补这个空：一个 Worker 进程�
 
 1. **Workers 源码**：`npm install` → 创建 `BLOG_KV` 命名空间 → `wrangler secret put` 配密码和会话密钥 → `npm run deploy`；
 2. **Pages 拖拽**：把仓库里的 `_worker.js` 丢进空目录上传，KV 绑定和环境变量在 Pages 控制台配，完全不需要本地构建；
-3. **Workers + 静态资产 + `_worker.js`**：留在 Workers 但跳过 Node 构建链。
+3. <strong>Workers + 静态资产 + `_worker.js`</strong>：留在 Workers 但跳过 Node 构建链。
 
 无论哪种，都必须做两件事：绑定 `BLOG_KV`、配置 `ADMIN_PASSWORD`（或哈希）和 `SESSION_SECRET`。**会话密钥没有任何硬编码默认值，没配就禁用后台**——一个默认密码就能进后台的系统，不该被部署到公网上。
 
@@ -101,4 +101,4 @@ Cloudflare Workers 免费计划 + KV 正好补这个空：一个 Worker 进程�
 - **静态化输出**：可选地把 KV 内容导出成纯静态站，兼顾极致的访问速度；
 - **更细的写限流**：把登录限流从 isolate 内搬到 KV / Durable Object，跨地域有效。
 
-仓库在这里：**[github.com/xfm0797/cf-kv-qyblog](https://github.com/xfm0797/cf-kv-qyblog)** —— 一台不要服务器的博客，11,326 行，从今天开始。
+仓库在这里：[**github.com/xfm0797/cf-kv-qyblog**](https://github.com/xfm0797/cf-kv-qyblog) —— 一台不要服务器的博客，11,326 行，从今天开始。

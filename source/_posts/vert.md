@@ -38,7 +38,7 @@ tags:
 
 **3. 自托管友好。** 纯静态产物，Docker 一行起服务；团队内网部署一个，全公司的格式转换需求就不用再经过任何第三方。
 
-**4. 与客户端工具流的合流。** 它和 sql.js（浏览器跑 SQLite）、pyodide（浏览器跑 Python）、dompdf.js（纯前端 HTML 转矢量 PDF）代表同一条路线：**"能用 WASM 在客户端算的，就别劳驾服务器"**。文件类工具是这个路线最早成熟的领域。
+<strong>4. 与客户端工具流的合流。</strong> 它和 sql.js（浏览器跑 SQLite）、pyodide（浏览器跑 Python）、dompdf.js（纯前端 HTML 转矢量 PDF）代表同一条路线：<strong>"能用 WASM 在客户端算的，就别劳驾服务器"</strong>。文件类工具是这个路线最早成熟的领域。
 
 ## 安装与上手
 

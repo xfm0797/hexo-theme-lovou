@@ -78,9 +78,9 @@ Content-Security-Policy:
 
 - **`script-src` 里不要有 `unsafe-inline`。** 有它等于没配——内联脚本是 XSS 最常见的落地方式。
 - **`strict-dynamic` + nonce** 是现代写法：初始只信任带 nonce 的脚本，它动态插入的脚本也自动被信任。这样不用维护一长串 CDN 域名白名单。
-- **`object-src 'none'`**：Flash 时代遗留，但仍有插件型攻击面。
-- **`base-uri 'none'`**：防止攻击者注入 `<base>` 把所有相对链接劫持到自己的域名。
-- **`frame-ancestors 'none'`**：防点击劫持（比 `X-Frame-Options` 更细）。
+- <strong>`object-src 'none'`</strong>：Flash 时代遗留，但仍有插件型攻击面。
+- <strong>`base-uri 'none'`</strong>：防止攻击者注入 `<base>` 把所有相对链接劫持到自己的域名。
+- <strong>`frame-ancestors 'none'`</strong>：防点击劫持（比 `X-Frame-Options` 更细）。
 
 配置建议：**先开 `Content-Security-Policy-Report-Only` 跑两周**，收集违规报告，把真实需要的域名加进去，再切正式模式。直接上正式模式，几乎一定会打断某个第三方脚本。
 
@@ -117,16 +117,16 @@ el.innerHTML = policy.createHTML(userContent);
 
 可落地的几条（按性价比）：
 
-1. **提交 lockfile，CI 用 `npm ci` / `pnpm install --frozen-lockfile`**，禁用漂移。
+1. <strong>提交 lockfile，CI 用 `npm ci` / `pnpm install --frozen-lockfile`</strong>，禁用漂移。
 2. **外部脚本加 SRI**：`<script src="..." integrity="sha384-..." crossorigin="anonymous">`。
 3. **审 postinstall**：用 `--ignore-scripts` 装依赖，或至少把新增的 postinstall 脚本纳入 review。
 4. **定期跑审计**：`npm audit` 有噪音但能捞出真的高危；配合 `osv-scanner` 更准。
 
 ## 六、还有几个一直被忽略的点
 
-- **`target="_blank"` 要带 `rel="noopener"`**（现代浏览器已默认 `noopener`，但老代码里仍值得统一）。
+- <strong>`target="_blank"` 要带 `rel="noopener"`</strong>（现代浏览器已默认 `noopener`，但老代码里仍值得统一）。
 - **URL 参数直接进 `href`** 是最常见的开放重定向来源：`?next=//evil.com`。校验时要看协议与 host，不能只 `startsWith('/')`。
-- **`postMessage` 必须校验 `origin`**，而且不能只校验 `event.origin.includes('example.com')`——`example.com.evil.com` 会通过。
+- <strong>`postMessage` 必须校验 `origin`</strong>，而且不能只校验 `event.origin.includes('example.com')`——`example.com.evil.com` 会通过。
 - **JSON 响应别用 `eval` 解析**（历史遗留），也别把用户输入拼进 `JSON.parse` 之外的执行上下文。
 - **富文本的图片上传**：允许 `data:` URI 的 img 可能是 SVG 藏脚本（`<svg><script>`），要校验 MIME 并重编码。
 

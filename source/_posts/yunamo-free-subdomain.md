@@ -15,7 +15,7 @@ tags:
 
 > 不用信用卡、不注入广告、几分钟生效——给 demo、文档站和 side project 一个能一直保留的地址
 
-申请入口：**[https://yunamo.com/register?ref=adc38251fa3db84c](https://yunamo.com/register?ref=adc38251fa3db84c)**
+申请入口：[**点击注册 Yunamo**](https://yunamo.com/register?ref=adc38251fa3db84c)
 
 ---
 
@@ -45,7 +45,7 @@ tags:
 
 > 说明：官网 FAQ 明确「免费后缀不花钱、不要卡」；但部分高级后缀或更高账户等级可能涉及平台余额（NL），**具体价格以注册结算页显示为准**。这是推广文，我不想把话说满。
 
-开源仓库在这里：**[github.com/nodeloc/yunamo](https://github.com/nodeloc/yunamo)**，有英文和中文两份完整服务指南，还有明确的 RULES.md 使用规则——这点挺加分：一个免费服务敢把代码和规则都摊开，比"神秘免费"靠谱得多。
+开源仓库在这里：[**github.com/nodeloc/yunamo**](https://github.com/nodeloc/yunamo)，有英文和中文两份完整服务指南，还有明确的 RULES.md 使用规则——这点挺加分：一个免费服务敢把代码和规则都摊开，比"神秘免费"靠谱得多。
 
 ## 三、三步拿到一个地址
 
@@ -55,7 +55,7 @@ tags:
 在搜索框里输入想要的名字，比如 `fieldnotes`，挑一个后缀，查可用性。
 
 **第二步 · 登录**
-支持 GitHub / Google / NodeLoc 第三方登录，也能用邮箱直接注册。邀请码是可选的——走我的链接会自动带上：`[https://yunamo.com/register?ref=adc38251fa3db84c](https://yunamo.com/register?ref=adc38251fa3db84c)`。
+支持 GitHub / Google / NodeLoc 第三方登录，也能用邮箱直接注册。邀请码是可选的——走我的[注册链接](https://yunamo.com/register?ref=adc38251fa3db84c)会自动带上。
 
 **第三步 · 加一条记录**
 把主机商给你的值贴进 DNS 面板，完事。比如：
@@ -102,4 +102,4 @@ A、AAAA、CNAME、TXT、MX 之外还能开 DNSSEC；想自己管就切到自定
 
 如果你手上正好有个没名字的小项目，不妨花两分钟去搜个名字——反正不要钱。
 
-申请入口（含邀请码）：**[https://yunamo.com/register?ref=adc38251fa3db84c](https://yunamo.com/register?ref=adc38251fa3db84c)**
+申请入口（含邀请码）：[**点击注册 Yunamo**](https://yunamo.com/register?ref=adc38251fa3db84c)

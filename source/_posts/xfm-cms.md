@@ -173,7 +173,7 @@ php -S localhost:8000
 
 ### 数据库保护（重要）
 
-默认通过根目录 `.htaccess` 中的 `RewriteRule` 禁止外网访问 `data/`、`includes/`、`assets/cache/` 等敏感目录，并禁止 `assets/uploads/` 下执行 PHP 脚本。若你的主机**不支持 `.htaccess`**，请采取以下措施之一：
+默认通过根目录 `.htaccess` 中的 `RewriteRule` 禁止外网访问 `data/`、`includes/`、`assets/cache/` 等敏感目录，并禁止 `assets/uploads/` 下执行 PHP 脚本。若你的主机<strong>不支持 `.htaccess`</strong>，请采取以下措施之一：
 
 1. **将数据库移到 web 根目录外**（仅 SQLite，最安全）：
    编辑 `config.php`，修改 `DB_PATH`：
