@@ -12,6 +12,9 @@ links:
     avatar: https://cdn.jsdelivr.net/gh/xfm0797/cdn@main/images/avatar.png    
   - link: https://b.xfm.qzz.io
   - link: https://xfm.qzz.io
+  - link: https://xfm.loc.cc
+    name: XFMpress
+    desc: 一个自研的静态网站生成器
 ---
 
 欢迎交换友链，请通过关于页面中的联系方式找我，格式：`名称 + 链接 + 头像 + 简介`。
